@@ -40,6 +40,7 @@
 | [飞鸟云](https://feiniaoyun11.life/#/register?code=03lzB4ck) | ¥12（50G/月） | ¥15（400G） | 不限时 ¥10（200G） | 需代理 | 老牌机场 |
 | [DJ机场](https://xn--mes358a9urctx.com/#/register?code=vAeyB5yp) | ¥15.6（200G/月） | ¥6.5（1000G） | 不限时 ¥12（200G） | 需代理 | 低价套餐，购买前请确认当前价格 |
 | [唯兔云](https://kdupyn.v2cvipaff.cc/#/?code=6DuzM2z0) | ¥79.9（45G/月） | ¥14.9（100G） | — | 可直连 | 新机场，延迟低 |
+| [良心云](https://xn--9kqz23b19z.com/#/register?code=GF82xsP4) | — | ¥6（1T） | 一次性 ¥21（1T） | — | — |
 | [光速云](https://huifre78ur.gsyvipaff.com/#/?code=QNWo85MP) | ¥99（59G/月） | ¥23（148G） | — | 可直连 | 新机场，可以自行试用判断 |
 | [魔戒](https://www.mojie.cyou/#/register?code=bpuw3ZbF) | — | — | 不限时 ¥19.9（130G） | 需代理 | 节点数量以官网为准 |
 | [泡芙云](https://www.paofu.cloud/auth/register?code=5r2c) | — | ¥12（100G） | — | 需代理 | 老牌机场 |
