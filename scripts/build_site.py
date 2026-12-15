@@ -23,6 +23,9 @@ SITE_NAME = "Share SSR V2ray"
 # Google Search Console「HTML 标记」验证。删除本行会导致 GSC 掉所有权。
 GOOGLE_SITE_VERIFICATION = "O_76VXLiuuWKoZ7mVEi3XaKBPBZdt0diYCyNwaTeArY"
 
+# Bing Webmaster Tools「HTML Meta Tag」验证。
+BING_SITE_VERIFICATION = "E8DE5838B76EF135ACAE44E9820DB2B2"
+
 ANALYTICS_SNIPPET = (
     '<script async src="https://tongji.linliang.top/script.js" '
     'data-website-id="b8b50806-c8aa-42c4-98e7-a630e13b7004"></script>'
@@ -193,6 +196,7 @@ def render_page(normal: list[Service], low_cost: list[Service]) -> str:
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">
+  <meta name="msvalidate.01" content="{BING_SITE_VERIFICATION}">
   {render_meta(title, description, "")}
   <meta name="theme-color" content="#f7f8fc">
   <title>{title}</title>
