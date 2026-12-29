@@ -4,6 +4,8 @@ Clash、Shadowsocks、V2ray 使用教程，机场推荐，以及跨平台代理�
 
 **在线阅读**：<https://selierlin.github.io/Share-SSR-V2ray/>
 
+**延迟参考**：[节点延迟看板](https://selierlin.github.io/Share-SSR-V2ray/latency/) · [Markdown 快照](LATENCY.md)
+
 > 面向 Windows、macOS、iOS、Android 和 Linux 用户，提供机场选择、代理客户端配置及常见问题排查资料。
 >
 > **文档用途**：仅供学习和交流使用，不得用于商业目的或违法活动。项目中的第三方链接不保证长期有效，请自行判断风险。
@@ -21,6 +23,7 @@ Clash、Shadowsocks、V2ray 使用教程，机场推荐，以及跨平台代理�
 
 - [快速开始](#快速开始)
 - [机场与订阅推荐](#机场与订阅推荐)
+- [节点延迟参考](#节点延迟参考)
 - [客户端使用教程](#客户端使用教程)
   - [Clash](#clash)
   - [Shadowsocks](#shadowsocks)
@@ -36,6 +39,13 @@ Clash、Shadowsocks、V2ray 使用教程，机场推荐，以及跨平台代理�
 机场和订阅信息变化较快，使用前请自行确认官网、价格、协议支持和退款规则。**不建议在不了解服务商的情况下购买长期套餐。**
 
 - [查看机场、套餐与订阅说明](1-share-ssr-v2ray.md)
+
+## 节点延迟参考
+
+- [在线延迟看板](https://selierlin.github.io/Share-SSR-V2ray/latency/)
+- [Markdown 快照](LATENCY.md)
+
+各机场节点的延迟与可达性由广州移动线路每日探测，页面展示中位延迟、可达率和节点明细。数据为固定线路、固定时段的单项参考，不代表下载速度、流媒体解锁能力或长期稳定性。
 
 ## 客户端使用教程
 

@@ -119,3 +119,102 @@ h3 { margin: 0; font-size: 1.25rem; }
   .guide-article { padding: 24px 20px; border-radius: 18px; }
   .guide-content { font-size: .97rem; }
 }
+
+/* 延迟看板与首页延迟摘要 */
+.latency-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex: 0 0 auto; background: #98a2b3; }
+.latency-dot.is-good { background: #047857; }
+.latency-dot.is-mid { background: #b45309; }
+.latency-dot.is-high { background: #b42318; }
+.latency-dot.is-none { background: #98a2b3; }
+.latency-badge { display: inline-flex; align-items: center; justify-content: center; min-width: 58px; padding: 2px 9px; border-radius: 999px; font-size: .78rem; font-weight: 750; line-height: 1.5; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.latency-badge.is-good { color: #047857; background: #ecfdf5; }
+.latency-badge.is-mid { color: #92400e; background: #fffbeb; }
+.latency-badge.is-high { color: #b42318; background: #fef2f2; }
+.latency-badge.is-none { color: #475467; background: #f2f4f7; }
+.service-latency { display: flex; align-items: center; gap: 7px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line); color: var(--muted); font-size: .8rem; text-decoration: none; font-variant-numeric: tabular-nums; }
+.service-latency strong { color: var(--ink); font-weight: 750; }
+.service-latency:hover, .service-latency:hover strong { color: var(--accent-dark); }
+.service-latency-arrow { margin-left: auto; color: var(--accent-dark); font-weight: 700; white-space: nowrap; }
+
+.latency-hero { background: radial-gradient(circle at 78% 0%, #dfe2ff 0, transparent 32%), linear-gradient(135deg, #f7f8ff 0%, #eef0ff 100%); border-bottom: 1px solid #e3e6f5; }
+.latency-hero-inner { padding: 18px 0 20px; }
+.latency-title-row { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
+.latency-page h1 { margin: 0; max-width: none; font-size: clamp(1.9rem, 3.2vw, 2.7rem); }
+.latency-meta { margin: 8px 0 0; color: var(--muted); font-size: .86rem; }
+.latency-meta strong { color: var(--ink); font-weight: 700; font-variant-numeric: tabular-nums; }
+.latency-lead { max-width: 470px; margin: 0; color: #4c566d; font-size: .86rem; line-height: 1.7; text-align: right; }
+.latency-lead code { padding: .1em .35em; background: #ffffff99; border: 1px solid #dfe2f2; border-radius: 5px; font-size: .9em; }
+
+.latency-main { padding: 16px 0 64px; }
+.latency-stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }
+.latency-stat { display: flex; flex-direction: column; padding: 11px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 8px 28px #202b4d08; }
+.latency-stat-label { color: var(--muted); font-size: .76rem; font-weight: 650; }
+.latency-stat strong { margin-top: 2px; font-size: 1.45rem; font-weight: 800; line-height: 1.15; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.latency-stat-sub { margin-top: 2px; color: var(--muted); font-size: .72rem; }
+
+.latency-panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 8px 28px #202b4d08; overflow: hidden; }
+.latency-panel-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; padding: 12px 20px 10px; border-bottom: 1px solid var(--line); }
+.latency-panel-head h2 { font-size: 1.3rem; }
+.latency-panel-head p { margin: 4px 0 0; color: var(--muted); font-size: .8rem; }
+.latency-legend { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 12px; color: var(--muted); font-size: .74rem; white-space: nowrap; }
+.latency-legend span { display: inline-flex; align-items: center; gap: 5px; }
+.latency-legend .latency-dot { width: 7px; height: 7px; }
+.latency-table-wrap { overflow-x: auto; }
+.latency-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.latency-table th, .latency-table td { padding: 8px 20px; border-bottom: 1px solid var(--line); text-align: right; vertical-align: middle; font-size: .9rem; }
+.latency-table thead th { padding-top: 7px; padding-bottom: 7px; background: #fafbfe; color: var(--muted); font-size: .73rem; font-weight: 700; white-space: nowrap; }
+.latency-table th:first-child, .latency-table td:first-child { text-align: left; }
+.latency-table tbody tr:last-child th, .latency-table tbody tr:last-child td { border-bottom: none; }
+.latency-table tbody tr:hover { background: #fbfbfe; }
+.latency-airport-name { color: var(--ink); font-weight: 750; text-decoration: none; }
+.latency-airport-name:hover { color: var(--accent-dark); }
+.latency-airport-sub { display: block; max-width: 320px; margin-top: 1px; overflow: hidden; color: var(--muted); font-size: .72rem; font-weight: 400; text-overflow: ellipsis; white-space: nowrap; }
+.latency-rate { display: inline-flex; align-items: center; justify-content: flex-end; gap: 8px; min-width: 112px; }
+.latency-rate-bar { width: 58px; height: 5px; border-radius: 99px; background: #eef0f7; overflow: hidden; }
+.latency-rate-bar i { display: block; height: 100%; border-radius: 99px; background: var(--accent); }
+.latency-panel-note { margin: 0; padding: 7px 20px 9px; border-top: 1px solid var(--line); color: var(--muted); font-size: .75rem; line-height: 1.6; }
+.latency-mobile-list { display: none; }
+
+.latency-details-section { margin-top: 26px; }
+.latency-section-head { margin-bottom: 12px; }
+.latency-section-head h2 { font-size: 1.3rem; }
+.latency-section-head p { margin: 4px 0 0; color: var(--muted); font-size: .8rem; }
+.latency-details { display: grid; gap: 10px; }
+.latency-airport-details { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 4px 18px #202b4d06; scroll-margin-top: 20px; }
+.latency-airport-details summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 18px; cursor: pointer; list-style: none; font-weight: 700; }
+.latency-airport-details summary::-webkit-details-marker { display: none; }
+.latency-airport-details summary::after { content: "＋"; margin-left: 8px; color: var(--muted); font-weight: 600; }
+.latency-airport-details[open] summary::after { content: "－"; }
+.latency-summary-meta { margin-left: auto; color: var(--muted); font-size: .8rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+.latency-node-wrap { overflow-x: auto; border-top: 1px solid var(--line); }
+.latency-node-table { width: 100%; border-collapse: collapse; font-size: .84rem; }
+.latency-node-table th, .latency-node-table td { padding: 8px 18px; border-bottom: 1px solid #f0f2f7; text-align: left; }
+.latency-node-table th { background: #fafbfe; color: var(--muted); font-size: .72rem; font-weight: 700; }
+.latency-node-table th:nth-child(n+3), .latency-node-table td:nth-child(n+3) { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.latency-node-table tr:last-child td { border-bottom: none; }
+.latency-node-name { overflow-wrap: anywhere; }
+.latency-empty { color: var(--muted); text-align: center !important; }
+
+@media (max-width: 780px) {
+  .latency-hero-inner { padding: 18px 0 22px; }
+  .latency-title-row { display: block; }
+  .latency-lead { max-width: none; margin-top: 12px; text-align: left; }
+  .latency-main { padding: 16px 0 48px; }
+  .latency-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .latency-stat { padding: 11px 13px; }
+  .latency-stat strong { font-size: 1.4rem; }
+  .latency-panel-head { display: block; padding: 14px 16px 12px; }
+  .latency-legend { justify-content: flex-start; margin-top: 8px; }
+  .latency-table-wrap { display: none; }
+  .latency-mobile-list { display: grid; gap: 0; }
+  .latency-mobile-card { padding: 13px 16px; border-bottom: 1px solid var(--line); }
+  .latency-mobile-card:last-child { border-bottom: none; }
+  .latency-mobile-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .latency-mobile-meta { display: flex; justify-content: space-between; gap: 12px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+  .latency-mobile-meta strong { color: var(--ink); font-weight: 700; }
+  .latency-mobile-fast { margin: 6px 0 0; overflow: hidden; color: var(--muted); font-size: .74rem; text-overflow: ellipsis; white-space: nowrap; }
+  .latency-panel-note { padding: 9px 16px 11px; }
+  .latency-airport-details summary { padding: 12px 14px; flex-wrap: wrap; gap: 4px 10px; }
+  .latency-summary-meta { margin-left: 0; }
+  .latency-node-table th, .latency-node-table td { padding: 8px 12px; }
+}
