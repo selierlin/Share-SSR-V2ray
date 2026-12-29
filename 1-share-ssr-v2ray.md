@@ -50,8 +50,7 @@
 | [速鹰666](https://suying567.com/auth/register?code=MwSm) | — | ¥19.99（100G） | — | 需代理 | 同上 |
 | [优云666](https://youyun789.com/auth/register?code=8G2d) | — | ¥19.99（100G） | 注册赠送 10G；签到赠送 1–7G | 需代理 | 同上 |
 | [比心云](https://www.bixiny.ltd/#/register?code=JUKnmMi9) | — | ¥10（120G） | — | 可直连 | 流量较多、带宽较大 |
-| [TAG](https://tagss11.pro/#/auth/QKixodaz) | ¥162（约 16G/月） | — | — | 需代理 | 维护时间较长，地区较多 |
-| ~~[在人间](https://hizrj.xyz/#/register?code=AcCWmjkU)~~ | ~~—~~ | ~~—~~ | ~~—~~ | ~~需代理~~ | 跑路了 |
+| [比特云](https://bityun.org/#/register?code=5YL8siKE) | ¥236.5（180G/月） | ¥25.3（180G/月） | — | 需代理 | 三档套餐（180G / 420G / 1024G）；5 台设备 |
 
 ## 免费与低价机场
 
