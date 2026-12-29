@@ -39,17 +39,17 @@
 | 机场 | 年付套餐 | 月付套餐 | 其它套餐 | 注册页访问 | 备注 |
 | --- | --- | --- | --- | --- | --- |
 | [飞鸟云](https://feiniaoyun11.life/#/register?code=03lzB4ck) | ¥12（50G/月） | ¥15（400G） | 不限时 ¥10（200G） | 需代理 | — |
-| [小强云](https://xn--yetq7e.xyz/#/register?code=huOsrMlJ) | — | ¥6（66G） | 不限时 ¥28.8（88G） | 可直连 | 不验证邮箱 |
 | [唯兔云](https://vfdgd5.fedttt.my/#/?code=6DuzM2z0) | ¥79.9（45G/月） | ¥14.9（100G，限时） | — | 可直连 | 日常月付 ¥24.9（165G） |
+| [速鹰666](https://suying567.com/auth/register?code=MwSm) | — | ¥19.99（100G） | — | 需代理 | — |
+| [泡泡Dog](https://iepl.io/#/register?code=0tGRqVWN) | ¥116.6（888G/年） | ¥15.4（88G） | — | 需代理 | — |
 | [DJ机场](https://xn--mes358a9urctx.com/#/register?code=vAeyB5yp) | ¥15.6（200G/月） | ¥6.5（1000G） | 不限时 ¥12（200G） | 需代理 | — |
+| [优云666](https://youyun789.com/auth/register?code=8G2d) | — | ¥19.99（100G） | 注册赠送 10G；签到赠送 1–7G | 需代理 | — |
+| [小强云](https://xn--yetq7e.xyz/#/register?code=huOsrMlJ) | — | ¥6（66G） | 不限时 ¥28.8（88G） | 可直连 | 不验证邮箱 |
 | [极客云](https://jike0.net/auth/register?code=kP24) | — | ¥19.99（100G） | 注册赠送 10G | 需代理 | — |
 | [比心云](https://www.bixiny.ltd/#/register?code=JUKnmMi9) | — | ¥10（120G） | — | 可直连 | — |
 | [魔戒](https://www.mojie.cyou/#/register?code=bpuw3ZbF) | — | — | 不限时 ¥19.9（130G） | 需代理 | — |
 | [良心云](https://xn--9kqz23b19z.com/#/register?code=GF82xsP4) | — | ¥6（1T） | 一次性 ¥21（1T） | 需代理 | — |
-| [泡泡Dog](https://iepl.io/#/register?code=0tGRqVWN) | ¥116.6（888G/年） | ¥15.4（88G） | — | 需代理 | — |
 | [光速云](https://huifre78ur.gsyvipaff.com/#/?code=QNWo85MP) | ¥99（69G/月） | ¥25（168G） | 不限时 ¥147（247G） | 可直连 | — |
-| [优云666](https://youyun789.com/auth/register?code=8G2d) | — | ¥19.99（100G） | 注册赠送 10G；签到赠送 1–7G | 需代理 | — |
-| [速鹰666](https://suying567.com/auth/register?code=MwSm) | — | ¥19.99（100G） | — | 需代理 | — |
 | [泡芙云](https://www.paofu.cloud/auth/register?code=5r2c) | — | ¥12（100G） | — | 需代理 | — |
 | [比特云](https://bityun.org/#/register?code=5YL8siKE) | ¥236.5（180G/月） | ¥25.3（180G/月） | — | 需代理 | 三档套餐（180G / 420G / 1024G）；5 台设备 |
 
