@@ -190,7 +190,7 @@ def render_home_latency(service_name: str, latency_map: dict[str, dict]) -> str:
     )
 
 
-def render_card(service: Service, latency_line: str = "") -> str:
+def render_card(service: Service, category: str, rank: int, latency_line: str = "") -> str:
     details = [
         ("年付套餐", service.annual_plan),
         ("月付套餐", service.monthly_plan),
@@ -207,7 +207,9 @@ def render_card(service: Service, latency_line: str = "") -> str:
     return f"""<article class="service-card">
   <div class="card-heading">
     <h3>{html.escape(service.name)}</h3>
-    <a class="register-button" href="{safe_url}" target="_blank" rel="nofollow sponsored noopener">立即注册<span aria-hidden="true"> ↗</span></a>
+    <a class="register-button" href="{safe_url}" target="_blank" rel="nofollow sponsored noopener"
+       data-umami-event="airport-register" data-umami-event-airport="{html.escape(service.name)}"
+       data-umami-event-rank="{rank}" data-umami-event-category="{html.escape(category)}">立即注册<span aria-hidden="true"> ↗</span></a>
   </div>
   <div class="details">{detail_html}</div>{latency_block}
   {note}
@@ -219,14 +221,17 @@ def render_group(
     services: list[Service],
     description: str = "",
     latency_map: dict[str, dict] | None = None,
+    start_rank: int = 1,
 ) -> str:
     description_html = f'<p class="group-description">{html.escape(description)}</p>' if description else ""
     cards = "\n".join(
         render_card(
             service,
+            title,
+            rank,
             render_home_latency(service.name, latency_map) if latency_map is not None else "",
         )
-        for service in services
+        for rank, service in enumerate(services, start=start_rank)
     )
     anchor = "low-cost" if title.startswith("免费") else "recommended"
     return f"""<section class="service-group" id="{anchor}">
@@ -455,7 +460,10 @@ def render_page(normal: list[Service], low_cost: list[Service], latency_map: dic
     description = "整理机场与代理订阅注册信息，以及 Clash Party、v2rayN 和 v2rayNG 客户端配置教程入口。"
     latency_nav = '<a href="latency/">延迟参考</a>' if latency_map is not None else ""
     normal_group = render_group("注册站点", normal, "适合希望直接注册并自行选择套餐的用户。", latency_map)
-    low_group = render_group("免费与低价机场", low_cost, "适合轻度使用或临时备用；购买前请先核对服务商当前规则。", latency_map)
+    low_group = render_group(
+        "免费与低价机场", low_cost, "适合轻度使用或临时备用；购买前请先核对服务商当前规则。",
+        latency_map, start_rank=len(normal) + 1,
+    )
     return f"""<!doctype html>
 <html lang="zh-CN">
 <head>
